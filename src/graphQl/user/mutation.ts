@@ -5,4 +5,4 @@ export const Mutation = `#graphql
         email: String!,
         password: String!
     ): String
-`
+`;
