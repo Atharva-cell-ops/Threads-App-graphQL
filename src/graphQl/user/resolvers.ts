@@ -9,6 +9,15 @@ const queries = {
         });
         return token;
     },
+
+    getcurrentLoggedInUser: async(_:any, parameter: any, context: any) => {
+        if(context && context.user){
+            const id = context.user.id;
+            const user = await userservice.getuserbyId(id);
+            return user;
+        }
+        return "I don't know who are you?.."
+    },
 };
 
 const Mutation = {

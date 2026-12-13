@@ -3,4 +3,6 @@ export const queries = `#graphql
         email: String!,
         password: String!
     ): String
+
+    getcurrentLoggedInUser: User
 `;

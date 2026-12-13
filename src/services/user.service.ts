@@ -31,6 +31,10 @@ class userservice {
         });
     }
 
+    public static getuserbyId(id: string) {
+        return prismaClient.user.findUnique({ where: { id } });
+    }
+
     private static getUserByEmail(email: string){
         return prismaClient.user.findUnique({where: {email}})
     }

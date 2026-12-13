@@ -5,6 +5,8 @@ export async function createApolloGraphQLserver() {
     // Create graphql server
     const gqlserver = new ApolloServer({
     typeDefs: `
+        
+        ${user.typeDefs}
         type Query {
             ${user.queries}
         }
